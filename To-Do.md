@@ -1,5 +1,15 @@
 # What to do next?
 
+- [ ] Extend using your own mood detection API 👍 New repo: "mood-detection"
+ Binary classification using image processing (& try to combine it with Neural Network technique from a labeled happy-sad dataset face) 
+- simple FACE detection API (that returns JSON data like MS AZURE Emotion API) [multiple users]
+- face landmark detection - multiple users with a cap of 2-3 [depending upon computation]
+- Image processing on raw features like lip distance etc - data analysis and classification on that - MEHUL's help
+- NN on already given dataset using hadoop or MAP REDUCE or tensorflow, etc whatever...
+- Combine ur own created dataset with that and retrain and then test its accuracy & computation...
+- theoretically I ll have to understand how face recognition takes place using Deep Learning and NN... to and use those 
+ concepts on face landmarks..
+- [ ] Also give the option of creating a manual labeled dataset of tagging happy/ not happy pics of yourself and a few of your friends... in real time video feed...
 - [ ] can multiple keys be used from same IP address? Will Microsoft allow that?
 - [ ] config file to store attributes of all keys like - used API calls, remaining calls etc etc
 
