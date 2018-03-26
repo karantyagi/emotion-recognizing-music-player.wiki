@@ -10,7 +10,20 @@
 - theoretically I ll have to understand how face recognition takes place using Deep Learning and NN... to and use those 
  concepts on face landmarks..
 - [ ] Also give the option of creating a manual labeled dataset of tagging happy/ not happy pics of yourself and a few of your friends... in real time video feed...
+
+REFERENCES:
+http://answers.opencv.org/question/10583/moodemotion-detection-happy-to-sad-using-opencv/
+https://www.pyimagesearch.com/2017/04/03/facial-landmarks-dlib-opencv-python/
+https://github.com/ageitgey/face_recognition
+LUXAND FACE RECOGNITION
+http://pushbuttons.io/blog/2015/4/27/smile-detection-in-python-opencv
+https://github.com/yosuke-furukawa/smile-face-detector
+https://www.pyimagesearch.com/2017/04/03/facial-landmarks-dlib-opencv-python/
+
+
+
 - [ ] can multiple keys be used from same IP address? Will Microsoft allow that?
 - [ ] config file to store attributes of all keys like - used API calls, remaining calls etc etc
 
 - [ ] use open source module for emotion detection
+
