@@ -42,6 +42,8 @@ Detect interesting face points, like nose tip, mouth corners, eye locations, clo
 
 
 -> Demos inspiration:
+https://www.affectiva.com/product/emotion-sdk/ => use their student evaluation API
 https://www.youtube.com/watch?v=r7ZpwhVcuQ8
+
 
 
