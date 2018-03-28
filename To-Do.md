@@ -13,6 +13,12 @@
 
 REFERENCES:
 - http://answers.opencv.org/question/10583/moodemotion-detection-happy-to-sad-using-opencv/
+
+Once you have detected the region you can go to psosible directions
+
+Match the head image versus a database of images of emotions, try to find the closest matching element and assign the same classification/label.
+Detect interesting face points, like nose tip, mouth corners, eye locations, closed/open lids and determine a relation between this elements for each mood.
+
 - https://www.pyimagesearch.com/2017/04/03/facial-landmarks-dlib-opencv-python/
 - https://github.com/ageitgey/face_recognition
 - LUXAND FACE RECOGNITION
@@ -26,4 +32,9 @@ REFERENCES:
 - [ ] config file to store attributes of all keys like - used API calls, remaining calls etc etc
 
 - [ ] use open source module for emotion detection
+
+
+-> Demos inspiration:
+https://www.youtube.com/watch?v=r7ZpwhVcuQ8
+
 
